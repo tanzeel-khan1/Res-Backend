@@ -34,7 +34,3 @@ coverage/
 
 # Vercel
 .vercel/
-
-# Temporary files
-*.tmp
-

@@ -12,5 +12,4 @@ router.get("/users", verifyToken, requireAdmin, getAllUsers);
 router.delete("/users/:id", verifyToken, requireAdmin, deleteUser);
 router.patch("/users/:id", verifyToken, requireAdmin, updateUser);
 
-module.exports = router;        
-
+module.exports = router;
